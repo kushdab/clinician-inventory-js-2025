@@ -1,0 +1,14 @@
+{
+  "name": "clinician-inventory-js-2025",
+  "version": "1.0.0",
+  "description": "A lightweight medicine batch and expiry tracker for rural dispensaries.",
+  "main": "inventory.js",
+  "keywords": [
+    "inventory",
+    "medical",
+    "batch-tracking",
+    "expiry-notifications"
+  ],
+  "author": "ClinicianTools",
+  "license": "MIT"
+}
